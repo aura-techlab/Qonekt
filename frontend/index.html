@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRL Link — Frontend</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>IRL Link</h1>
+    <p>Simple frontend to interact with the IRL Link backend.</p>
+  </header>
+
+  <main>
+    <section class="panel" id="profile-panel">
+      <h2>Create Profile</h2>
+      <form id="create-profile-form">
+        <label>
+          User ID
+          <input name="id" required />
+        </label>
+        <label>
+          Name
+          <input name="name" required />
+        </label>
+        <label>
+          University
+          <input name="university" required />
+        </label>
+        <label>
+          Bio
+          <textarea name="bio" rows="2"></textarea>
+        </label>
+        <label>
+          Interests (comma-separated)
+          <input name="interests" />
+        </label>
+        <label>
+          Vibe tag
+          <input name="vibe_tag" />
+        </label>
+        <label>
+          Profile photo URL
+          <input name="profile_photo_url" />
+        </label>
+        <button type="submit">Create Profile</button>
+      </form>
+      <pre class="output" id="create-profile-output"></pre>
+    </section>
+
+    <section class="panel" id="discover-panel">
+      <h2>Discover</h2>
+      <form id="discover-form">
+        <label>
+          University
+          <input name="university" required />
+        </label>
+        <button type="submit">Search</button>
+      </form>
+      <pre class="output" id="discover-output"></pre>
+    </section>
+
+    <section class="panel" id="linkup-panel">
+      <h2>Send Linkup Request</h2>
+      <form id="linkup-form">
+        <label>
+          Sender ID
+          <input name="sender_id" required />
+        </label>
+        <label>
+          Receiver ID
+          <input name="receiver_id" required />
+        </label>
+        <label>
+          Location
+          <input name="suggested_location" required />
+        </label>
+        <label>
+          Time
+          <input name="suggested_time" required />
+        </label>
+        <button type="submit">Send</button>
+      </form>
+      <pre class="output" id="linkup-output"></pre>
+    </section>
+
+    <section class="panel" id="requests-panel">
+      <h2>Get My Requests</h2>
+      <form id="requests-form">
+        <label>
+          User ID
+          <input name="user_id" required />
+        </label>
+        <button type="submit">Load</button>
+      </form>
+      <pre class="output" id="requests-output"></pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>Running against <strong id="api-root"></strong></p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
